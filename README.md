@@ -29,4 +29,4 @@ Use the tabs at the bottom to demolish, build, scoop and change the world. Use W
 - `index.html` contains the supplied game, its styles and simulation.
 - `visuals.js` contains the WebGL renderer, procedural maps, HDR loader and visual controls.
 
-The original game code and embedded assets were supplied by the project owner. Check the rights to any supplied assets before redistributing them. No third-party HDR images are bundled.
+The game code and embedded assets were provided with this project. Check the rights to supplied assets before redistributing them. No third-party HDR images are bundled.
